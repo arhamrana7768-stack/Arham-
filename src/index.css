@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    direction: rtl;
+    font-family: "Noto Naskh Arabic", "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    background-color: #f5f8fc;
+    color: #14273d;
+    line-height: 1.75;
+  }
+}
